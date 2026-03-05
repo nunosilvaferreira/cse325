@@ -1,0 +1,11 @@
+@PizzaApi_HostAddress = http://localhost:5108
+
+GET {{PizzaApi_HostAddress}}/api/pizzas
+Accept: application/json
+
+###
+
+GET {{PizzaApi_HostAddress}}/api/pizzas/4
+Accept: application/json
+
+###

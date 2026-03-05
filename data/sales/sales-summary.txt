@@ -1,0 +1,7 @@
+Sales Summary
+----------------------------
+ Total Sales: $6,552.49
+ Details:
+  north.txt: $2,480.75
+  online.txt: $1,840.99
+  south.txt: $2,230.75

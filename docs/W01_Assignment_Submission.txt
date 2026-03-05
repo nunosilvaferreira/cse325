@@ -1,0 +1,88 @@
+W01 Assignment: .NET Applications
+Date: March 5, 2026
+
+I followed the training steps and generated the two required artifacts below.
+
+1) Output from Create a web API with ASP.NET Core controllers
+Endpoint: GET /api/pizzas
+Output:
+[
+  {
+    "Id": 1,
+    "Name": "Classic Cheese",
+    "Description": "Mozzarella, tomato sauce, basil",
+    "Price": 9.99
+  },
+  {
+    "Id": 2,
+    "Name": "Pepperoni",
+    "Description": "Pepperoni, mozzarella, tomato sauce",
+    "Price": 11.49
+  },
+  {
+    "Id": 3,
+    "Name": "BBQ Chicken",
+    "Description": "BBQ sauce, chicken, red onion",
+    "Price": 12.75
+  },
+  {
+    "Id": 4,
+    "Name": "Mediterranean Veggie",
+    "Description": "Feta, olives, bell peppers, spinach",
+    "Price": 12.25
+  }
+]
+
+Additional record added: Id 4 (Mediterranean Veggie).
+
+2) Sales summary function (Work with files and directories in a .NET app)
+
+static void WriteSalesSummaryReport(string salesDirectory, string reportPath)
+{
+    if (!Directory.Exists(salesDirectory))
+    {
+        throw new DirectoryNotFoundException($"Sales directory not found: {salesDirectory}");
+    }
+
+    string[] files = Directory.GetFiles(salesDirectory, "*.txt")
+        .Where(file => !Path.GetFullPath(file).Equals(Path.GetFullPath(reportPath), StringComparison.OrdinalIgnoreCase))
+        .ToArray();
+
+    if (files.Length == 0)
+    {
+        throw new FileNotFoundException($"No sales files found in {salesDirectory}");
+    }
+
+    var totals = new List<(string FileName, decimal Total)>();
+    decimal grandTotal = 0m;
+
+    foreach (string file in files)
+    {
+        decimal fileTotal = 0m;
+        foreach (string line in File.ReadLines(file))
+        {
+            if (decimal.TryParse(line.Trim(), NumberStyles.Number, CultureInfo.InvariantCulture, out decimal value))
+            {
+                fileTotal += value;
+            }
+        }
+
+        totals.Add((Path.GetFileName(file), fileTotal));
+        grandTotal += fileTotal;
+    }
+
+    CultureInfo reportCulture = CultureInfo.GetCultureInfo("en-US");
+
+    var report = new StringBuilder();
+    report.AppendLine("Sales Summary");
+    report.AppendLine(new string('-', 28));
+    report.AppendLine($" Total Sales: {grandTotal.ToString("C", reportCulture)}");
+    report.AppendLine(" Details:");
+
+    foreach (var item in totals.OrderBy(t => t.FileName, StringComparer.OrdinalIgnoreCase))
+    {
+        report.AppendLine($"  {item.FileName}: {item.Total.ToString("C", reportCulture)}");
+    }
+
+    File.WriteAllText(reportPath, report.ToString());
+}

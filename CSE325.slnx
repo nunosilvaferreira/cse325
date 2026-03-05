@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PizzaApi/PizzaApi.csproj" />
+    <Project Path="src/SalesReport/SalesReport.csproj" />
+  </Folder>
+</Solution>
