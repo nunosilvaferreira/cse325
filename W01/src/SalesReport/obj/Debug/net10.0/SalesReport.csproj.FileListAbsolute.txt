@@ -1,0 +1,15 @@
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\bin\Debug\net10.0\SalesReport.exe
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\bin\Debug\net10.0\SalesReport.deps.json
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\bin\Debug\net10.0\SalesReport.runtimeconfig.json
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\bin\Debug\net10.0\SalesReport.dll
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\bin\Debug\net10.0\SalesReport.pdb
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\obj\Debug\net10.0\SalesReport.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\obj\Debug\net10.0\SalesReport.AssemblyInfoInputs.cache
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\obj\Debug\net10.0\SalesReport.AssemblyInfo.cs
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\obj\Debug\net10.0\SalesReport.csproj.CoreCompileInputs.cache
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\obj\Debug\net10.0\SalesReport.dll
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\obj\Debug\net10.0\refint\SalesReport.dll
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\obj\Debug\net10.0\SalesReport.pdb
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\obj\Debug\net10.0\SalesReport.genruntimeconfig.cache
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\obj\Debug\net10.0\ref\SalesReport.dll
+C:\Users\psico\OneDrive\Desktop\Homework\cse325\src\SalesReport\obj\Debug\net10.0\SalesReport.sourcelink.json
